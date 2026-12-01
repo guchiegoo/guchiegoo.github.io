@@ -10,9 +10,16 @@ const BUDGET = 200 * 1024
 const dist = 'dist'
 const assets = join(dist, 'assets')
 
-if (!existsSync(assets)) {
-  console.error('check-size: dist/assets not found. Run `npm run build` first.')
+if (!existsSync(join(dist, 'index.html'))) {
+  console.error('check-size: dist/index.html not found. Run `npm run build` first.')
   process.exit(1)
+}
+
+// The site is a pure static redirect page right now (no React app, no module script): zero JS,
+// trivially under budget. Not an error - `npm run build` legitimately emits no dist/assets for it.
+if (!existsSync(assets)) {
+  console.log('check-size: no dist/assets (a static page with no JS bundle). 0.0 KB gzip, OK')
+  process.exit(0)
 }
 
 const kb = (n) => `${(n / 1024).toFixed(1)} KB`
