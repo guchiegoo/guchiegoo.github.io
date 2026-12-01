@@ -34,6 +34,7 @@ export const drop = {
 
 export const mission = {
   heading: 'The mission.',
+  tagline: 'Buy a hoodie. Save the world.',
   charity: 'We support charity work built on warmth. Sheep grow their own — we can’t, so with your help, we do what we can to bring warmth to the people who need it.',
   video: 'Watch the story — coming soon',
 }

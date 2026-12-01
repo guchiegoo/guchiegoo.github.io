@@ -138,6 +138,7 @@ export default function Home() {
             <h2 id="mission-title" className="display">
               {mission.heading}
             </h2>
+            <p className="mission__tagline">{mission.tagline}</p>
             <p className="mission__line">{mission.charity}</p>
           </Reveal>
           <Reveal delay={120}>

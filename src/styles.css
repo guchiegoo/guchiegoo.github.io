@@ -1148,6 +1148,13 @@ main:focus {
   margin-bottom: 1.25rem;
 }
 
+.mission__tagline {
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  font-weight: 700;
+  color: var(--signal);
+  margin-bottom: 1rem;
+}
+
 .mission__line {
   font-size: clamp(1.1rem, 2.4vw, 1.4rem);
   max-width: 32ch;
